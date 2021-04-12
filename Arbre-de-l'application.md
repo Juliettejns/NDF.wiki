@@ -1,5 +1,6 @@
-NDF
-|___ app ___ modeles 
+```NDF
+|___ app 
+|     |___ modeles 
 |     |         |_______ __init__.py
 |     |         |_______ donnees.py
 |     |_____ static
@@ -51,3 +52,4 @@ NDF
 |___ path.py
 |___ requirements.txt
 |___ run.py
+```
